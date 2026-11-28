@@ -1,0 +1,6 @@
+{
+  "name": "OFLOW Terminal",
+  "description": "Terminal de análisis de orderflow en tiempo real con Footprint, TPO, DOM agregado, mapas de liquidez y liquidaciones estimadas, mercados globales, Fed y agente IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
